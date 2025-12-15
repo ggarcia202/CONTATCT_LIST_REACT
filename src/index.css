@@ -1,0 +1,112 @@
+
+body {
+	background-color: #f5f7fa;
+	font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+		Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue",
+		sans-serif;
+}
+
+form {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+	gap: 12px;
+	margin-bottom: 16px;
+}
+
+
+input[type="text"] {
+	padding: 10px 12px;
+	border-radius: 6px;
+	border: 1px solid #ced4da;
+	transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input[type="text"]:focus {
+	outline: none;
+	border-color: #0d6efd;
+	box-shadow: 0 0 0 2px rgba(13, 110, 253, 0.15);
+}
+
+
+button.btn-primary {
+	margin-bottom: 20px;
+}
+
+
+.card {
+	border: none;
+	border-radius: 12px;
+	box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+	transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+	transform: translateY(-2px);
+	box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}
+
+
+.card-body {
+	position: relative;
+	padding: 16px 20px;
+}
+
+
+.card ul {
+	list-style: none;
+	padding-left: 0;
+	margin: 0;
+}
+
+.card ul li {
+	padding: 4px 0;
+	font-size: 0.95rem;
+	color: #333;
+}
+
+
+.card .btn-outline-danger {
+	border: none;
+	color: #dc3545;
+}
+
+.card .btn-outline-danger:hover {
+	background-color: rgba(220, 53, 69, 0.1);
+	color: #bb2d3b;
+}
+
+
+.card i.fa-trash-can {
+	font-size: 1.1rem;
+}
+
+
+@media (max-width: 576px) {
+	form {
+		grid-template-columns: 1fr;
+	}
+}
+
+
+.contact-field {
+	display: flex;
+	flex-direction: column;
+	margin-bottom: 10px;
+}
+
+.contact-field .label {
+	font-size: 0.75rem;
+	text-transform: uppercase;
+	letter-spacing: 0.05em;
+	color: #6c757d;
+	font-weight: 600;
+}
+
+.contact-field .value {
+	font-size: 0.95rem;
+	color: #212529;
+	background-color: #f8f9fa;
+	padding: 6px 10px;
+	border-radius: 6px;
+	margin-top: 2px;
+}
